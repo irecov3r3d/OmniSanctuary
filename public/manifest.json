@@ -1,0 +1,23 @@
+{
+  "name": "Omni-Sanctuary",
+  "short_name": "Sanctuary",
+  "description": "A trauma-informed, belief-anchored therapeutic PWA companion.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07080D",
+  "theme_color": "#C9A84C",
+  "icons": [
+    {
+      "src": "https://picsum.photos/seed/sanctuary/192/192",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://picsum.photos/seed/sanctuary/512/512",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
